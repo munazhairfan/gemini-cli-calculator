@@ -18,7 +18,7 @@ class Calculator:
 
     def __init__(self, master):
         self.master = master
-        master.title("Pastel Calculator")
+        master.title("gemini mathematics")
         master.configure(bg=self.COLOR_BG)
 
         master.minsize(300, 450)
